@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS Analytics",
+  "description": "Plataforma integral multisectorial de Business Intelligence, Machine Learning e Inteligencia Artificial bajo metodología CRISP-DM.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
